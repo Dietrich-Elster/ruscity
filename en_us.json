@@ -1,0 +1,20 @@
+{
+ "item.ruscity.rub1": "1 ruble",
+ "item.ruscity.rub10": "10 rubles",
+ "item.ruscity.rub100": "100 rubles",
+ "item.ruscity.borodinsky": "Borodinsky bread",
+ "item.ruscity.doshirak": "Doshirak",
+ "item.ruscity.pelmeni": "Pelmeni",
+ "item.ruscity.tushenka": "Stewed meat",
+ "item.ruscity.kolbasa": "Sausage",
+ "item.ruscity.sgushchenka": "Condensed milk",
+ "item.ruscity.chips": "Chips",
+ "item.ruscity.plombir": "Plombir ice cream",
+ "item.ruscity.kvass": "Kvass",
+ "item.ruscity.beer_abakan": "Abakanskoye beer",
+ "item.ruscity.vodka": "Vodka",
+ "entity.ruscity.resident": "Resident",
+ "entity.ruscity.trader": "Kiosk granny",
+ "entity.ruscity.buyer": "Scrap dealer",
+ "itemGroup.ruscity": "Russian Cities"
+}

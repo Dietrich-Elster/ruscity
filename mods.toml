@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+[[mods]]
+modId="ruscity"
+version="1.0.0"
+displayName="Russian Cities"
+description='''Постсоветские города, трассы, ларьки и приёмка металла.'''
+[[dependencies.ruscity]]
+modId="forge"
+mandatory=true
+versionRange="[36.2,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.ruscity]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5,1.17)"
+ordering="NONE"
+side="BOTH"
